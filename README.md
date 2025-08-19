@@ -15,8 +15,6 @@ Each record contains attributes such as:
 - **Fall/Found** – whether it was observed falling (*Fell*) or later discovered (*Found*)  
 - **Class** – type/classification of meteorite  
 
----
-
 ## Features
 
 - Data cleaning and preprocessing (handling invalid years, missing coordinates, etc.).  
@@ -31,11 +29,10 @@ Each record contains attributes such as:
 
 Clone the repository and install the required Python packages:
 
+## License
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+
 ```bash
 git clone https://github.com/your-username/meteorite-analysis.git
 cd meteorite-analysis
 pip install -r requirements.txt
-
-## License
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
-
